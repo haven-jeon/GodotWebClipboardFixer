@@ -1,0 +1,32 @@
+[gd_scene load_steps=3 format=3 uid="uid://b7cl8k8mykggn"]
+
+[ext_resource type="FontFile" uid="uid://bl3ho43w2spha" path="res://NotoSansKR-Regular.ttf" id="1_n51mc"]
+[ext_resource type="Script" uid="uid://dyl8f8a15jt1f" path="res://addons/clipboard_fixer/ClipboardFixer.gd" id="2_8lvy3"]
+
+[node name="Node2D" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+
+[node name="LineEdit" type="LineEdit" parent="."]
+layout_mode = 0
+offset_left = 137.0
+offset_top = 296.0
+offset_right = 451.0
+offset_bottom = 375.0
+theme_override_fonts/font = ExtResource("1_n51mc")
+
+[node name="ClipboardFixer" type="Node" parent="LineEdit"]
+script = ExtResource("2_8lvy3")
+metadata/_custom_type_script = "uid://dyl8f8a15jt1f"
+
+[node name="TextEdit" type="TextEdit" parent="."]
+layout_mode = 0
+offset_left = 635.0
+offset_top = 95.0
+offset_right = 1004.0
+offset_bottom = 554.0
+theme_override_fonts/font = ExtResource("1_n51mc")
+
+[node name="ClipboardFixer" type="Node" parent="TextEdit"]
+script = ExtResource("2_8lvy3")
+metadata/_custom_type_script = "uid://dyl8f8a15jt1f"

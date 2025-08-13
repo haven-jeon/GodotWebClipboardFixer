@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://c2w8gqj1v2x0y"]
+
+[ext_resource type="Script" path="res://ClipboardFixer.gd" id="1_abcde"]
+
+[node name="ClipboardFixer" type="Node"]
+script = ExtResource("1_abcde")
